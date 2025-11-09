@@ -39,7 +39,11 @@ class FhirApplication : Application(), DataCaptureConfig.Provider {
   private val dataStore by lazy { DemoDataStore(this) }
 
   private val baseUrl =
-    "https://us-central1-PROJECT_ID.cloudfunctions.net/fhir-datastore-proxy/"
+
+//    "https://us-central1-PROJECT_ID.cloudfunctions.net/fhir-datastore-proxy/"
+
+  // haydelawal cloud function url
+    "https://us-central1-android-health-gcl.cloudfunctions.net/fhir-datastore-proxy"
 
   override fun onCreate() {
     super.onCreate()
